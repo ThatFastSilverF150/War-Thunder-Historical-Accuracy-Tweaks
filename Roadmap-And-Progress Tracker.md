@@ -5,7 +5,7 @@
    - American Aviation *Delivered*
  ### - 0.2.3 
    - German Aviation *Committed*
-   - Weaponry and Ammunition (ALL TREES) *Tentative*
+   - Weaponry and Ammunition (ALL TREES) *Delivered*
  ### - 0.2.4 
    - Russian Aviation *Committed*
  ### - 0.2.5 
