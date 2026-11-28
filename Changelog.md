@@ -22,3 +22,9 @@
 # v0.2.2beta1
  - German Aviation Ranks I-II
  - Weaponry Pack completion
+ - F-86F-35
+
+# v0.2.2beta1a
+ - Corrected aircraft groups
+ - Minor corrections to the weaponry pack
+ - Fixed Localization.blk so that it will actually load the weaponry pack localization.
