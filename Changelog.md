@@ -18,3 +18,7 @@
     - J 9
     - J 29D
     - ♛Myrsky II
+
+# v0.2.2beta1
+ - German Aviation Ranks I-II
+ - Weaponry Pack completion
