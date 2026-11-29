@@ -8,7 +8,7 @@ Non-Italic nations will have vehicles named by their native language's Latin tra
 
 NATO call-signs will be an optional package when completed.
 
-## FEEDBACK WOULD BE VERY MUCH APPRECIATED TO FIX CONSISTENCY ISSUES THROUGHOUT DEVELOPMENT
+### FEEDBACK WOULD BE VERY MUCH APPRECIATED TO FIX CONSISTENCY ISSUES THROUGHOUT DEVELOPMENT
 
 ## Recent Changes
 - German Aviation Ranks I-II
@@ -21,7 +21,7 @@ NATO call-signs will be an optional package when completed.
 - All guns, missiles, rockets, bombs, cannons, and shells across all trees.
 
 ## Next Planned 
-- German Aviation Ranks I-II
+- German Aviation Ranks III-V
 
 # Disclaimer
 War Thunder Historical Accuracy Tweaks is **NOT** compatible with other langmods - **DO NOT** try mixing my mod with IFN1 or other langmods.
