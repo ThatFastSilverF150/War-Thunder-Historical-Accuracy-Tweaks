@@ -28,3 +28,7 @@
  - Corrected aircraft groups
  - Minor corrections to the weaponry pack
  - Fixed Localization.blk so that it will actually load the weaponry pack localization.
+
+ # 0.2.2beta2
+ - Overhauled the Weaponry Pack and made changes to correct consistency issues, most notably guns, launchers, and cannons, however some missiles were changed too.
+ - Added Rank III German Aviation and made other small changes to groups
