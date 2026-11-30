@@ -3,7 +3,7 @@
   - Swedish Aviation *Delivered*
  ### - 0.2.1 (2 betas *Delivered*)
    - American Aviation *Delivered*
- ### - 0.2.2 (3 betas *Delivered*)
+ ### - 0.2.2 (3 betas *In Progress*)
    - German Aviation *Committed*
    - Weaponry and Ammunition (ALL TREES) *Delivered*
  ### - 0.2.3 
