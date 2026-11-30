@@ -1,17 +1,19 @@
 # 0.2.X Beta - Aviation *Committed*
- ### - 0.2.1 
-   - Swedish Aviation *Delivered*
- ### - 0.2.2 
+ ### - 0.2.0 (1 beta *Delivered*)
+  - Swedish Aviation *Delivered*
+ ### - 0.2.1 (2 betas *Delivered*)
    - American Aviation *Delivered*
- ### - 0.2.3 
+ ### - 0.2.2 (3 betas *Delivered*)
    - German Aviation *Committed*
    - Weaponry and Ammunition (ALL TREES) *Delivered*
- ### - 0.2.4 
+ ### - 0.2.3 
    - Russian Aviation *Committed*
- ### - 0.2.5 
+ ### - 0.2.4 
    - British Aviation *Committed*
- ### - 0.2.6 
+ ### - 0.2.5 
    - French Aviation *Committed*
+ ### - 0.2.6 
+   - Japanese Aviation *Committed*
  ### - 0.2.7 
    - Italian Aviation *Committed*
  ### - 0.2.8 
