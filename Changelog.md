@@ -32,3 +32,6 @@
  # 0.2.2beta2
  - Overhauled the Weaponry Pack and made changes to correct consistency issues, most notably guns, launchers, and cannons, however some missiles were changed too.
  - Added Rank III German Aviation and made other small changes to groups
+
+ # 0.2.2beta2a
+ - Added HUD.csv
