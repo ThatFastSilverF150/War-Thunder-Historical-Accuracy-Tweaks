@@ -13,13 +13,14 @@ NATO call-signs will be an optional package when completed.
 ## Recent Changes
 - German Aviation Ranks III
 - Modified Weaponry pack to correct organization and consistency across all 7200 entries
+- HUD Text
 
 ## Current Additions
 - Swedish Aviation Ranks I-IX
 - American Aviation Ranks I-IX
 - German Aviation Ranks I-III
 - All guns, missiles, rockets, bombs, cannons, and shells across all trees.
-
+- HUD Text
 ## Next Planned 
 - German Aviation Ranks IV-V
 
