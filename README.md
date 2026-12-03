@@ -25,6 +25,6 @@ NATO call-signs will be an optional package when completed.
 # Disclaimer
 War Thunder Historical Accuracy Tweaks is **NOT** compatible with other langmods - **DO NOT** try mixing this mod with IFN1 or other langmods.
 
-### Contributor
+### Contributors:
 - Apollo
 - SHDWURCHINN
