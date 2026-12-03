@@ -35,3 +35,8 @@
 
  # 0.2.2beta2a
  - Added HUD.csv
+
+ # 0.2.2beta3
+ - German Aviation Ranks IV-VI
+ - F-15IA Placeholder
+ - Minor tweaks to weaponry and some planes
