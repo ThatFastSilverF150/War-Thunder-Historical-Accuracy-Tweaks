@@ -40,3 +40,8 @@
  - German Aviation Ranks IV-VI
  - F-15IA Placeholder
  - Minor tweaks to weaponry and some planes
+
+# 0.2.2beta4
+- German Aviation Ranks VII-IX
+- Spectre 35 Tech Tree Planes
+- Some hud pieces, including the new planes
