@@ -11,16 +11,17 @@ NATO call-signs will be an optional package when completed.
 ### FEEDBACK WOULD BE VERY MUCH APPRECIATED TO FIX CONSISTENCY ISSUES THROUGHOUT DEVELOPMENT
 
 ## Recent Changes
-- German Aviation Ranks IV-VI
+- German Aviation Ranks VII-IX
+- Spectre 35 Tech Tree Aircraft
 
 ## Current Additions
 - Swedish Aviation Ranks I-IX
 - American Aviation Ranks I-IX
-- German Aviation Ranks I-VI
+- German Aviation Ranks I-IX
 - All guns, missiles, rockets, bombs, cannons, and shells across all trees.
 - HUD Text
 ## Next Planned 
-- German Aviation Ranks VII-IX
+- Soviet Aviation Ranks VII-IX
 
 # Disclaimer
 War Thunder Historical Accuracy Tweaks is **NOT** compatible with other langmods - **DO NOT** try mixing this mod with IFN1 or other langmods.
