@@ -3,9 +3,10 @@
   - Swedish Aviation *Delivered*
  ### - 0.2.1 (2 betas *Delivered*)
    - American Aviation *Delivered*
- ### - 0.2.2 (4 betas *In Progress*)
-   - German Aviation *Committed*
+ ### - 0.2.2 (5 betas *Delivered*)
+   - German Aviation *Delivered*
    - Weaponry and Ammunition (ALL TREES) *Delivered*
+   - Some parts of the HUD and UI *Delivered*
  ### - 0.2.3 
    - Russian Aviation *Committed*
  ### - 0.2.4 
